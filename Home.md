@@ -6,7 +6,7 @@
 ### 性能諸元
 ---
 
-*画像*
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/mainimage.png)
 
 各機能はそれぞれウィンドウとして独立しており、自由にドッキング・タブ化するなどしてレイアウト可能です。
 
