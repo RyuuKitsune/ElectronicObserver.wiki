@@ -12,5 +12,6 @@
     * [情報](Information)
 * その他
     * [設定](Config)
-    * [故障かな？と思ったら](FAQ)
+    * [FAQ](FAQ)
+    * [実装予定](UpcomingFeatures)
     
