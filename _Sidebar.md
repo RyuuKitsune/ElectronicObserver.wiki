@@ -11,6 +11,7 @@
     * [図鑑](Album)
     * [情報](Information)
 * その他
+    * [導入](Install)
     * [設定](Config)
     * [FAQ](FAQ)
     * [実装予定](UpcomingFeatures)
