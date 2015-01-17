@@ -15,4 +15,5 @@
     * [設定](Config)
     * [FAQ](FAQ)
     * [実装予定](UpcomingFeatures)
+    * [その他](Other)
     
