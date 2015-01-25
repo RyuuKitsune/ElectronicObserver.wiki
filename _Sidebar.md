@@ -10,10 +10,11 @@
     * [戦闘](Battle)
     * [図鑑](Album)
     * [情報](Information)
+* その他の機能
+    * [設定](Config)
+    * [通知](Notification)
 * その他
     * [インストール](Install)
-    * [設定](Config)
     * [FAQ](FAQ)
     * [実装予定](UpcomingFeatures)
     * [その他](Other)
-    
