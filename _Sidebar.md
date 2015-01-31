@@ -12,6 +12,7 @@
     * [情報](Information)
 * 機能
     * [設定](Config)
+    * [レコード](Record)
     * [通知](Notification)
 * その他
     * [インストール](Install)
