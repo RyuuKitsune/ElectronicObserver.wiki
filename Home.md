@@ -53,4 +53,5 @@
 ### 連絡先など
 ---
 
-* 開発:[Andante](https://twitter.com/andanteyk)
+* 配布サイト: [ブルネイ工廠電気実験部](http://electronicobserver.blog.fc2.com/)
+* 開発: [Andante](https://twitter.com/andanteyk)
