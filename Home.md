@@ -33,7 +33,7 @@
 
 *このリンクの更新は遅れる可能性があります。最新版は[こちら](http://electronicobserver.blog.fc2.com/)で確認してください。*  
 
-[ver. 0.1.0 (2015/01/31)](http://bit.ly/1yhHrWG)  
+[ver. 0.1.1 (2015/02/03)](http://bit.ly/16dqIfn)  
 
 ### インストール・初期設定
 ---
