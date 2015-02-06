@@ -17,6 +17,7 @@
     * [通知](Notification)
 * その他
     * [インストール](Install)
+    * [更新履歴](ChangeLog)
     * [FAQ](FAQ)
     * [実装予定](UpcomingFeatures)
     * [その他](Other)
