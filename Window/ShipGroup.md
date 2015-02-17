@@ -3,7 +3,7 @@
 
 所属艦娘の状態をグループ化して確認することができます。
 
-*画像*
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/shipgroup.png)
 
 上部タブをクリックすると下部のグリッドにデータが表示されます。
 このタブはドラッグ&ドロップで並び替えすることができます。

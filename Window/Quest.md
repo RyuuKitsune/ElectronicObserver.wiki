@@ -1,7 +1,7 @@
 ## 任務ウィンドウ
 ---
 
-*画像*
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/quest.png)
 
 各種任務を確認できます。
 なお、艦これの仕様上、任務は各ページを開くまで更新されません。

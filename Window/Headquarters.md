@@ -1,7 +1,7 @@
 ## 司令部ウィンドウ
 ---
 
-*画像*
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/headquarters.png)
 
 現在の資源や司令部状況を確認できます。
 

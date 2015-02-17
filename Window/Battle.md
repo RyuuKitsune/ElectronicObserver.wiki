@@ -1,7 +1,7 @@
 ##戦闘ウィンドウ
 ---
 
-*画像*
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/battle.png)
 
 上から
 

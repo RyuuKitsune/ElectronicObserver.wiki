@@ -4,7 +4,7 @@
 ### 個別艦隊ウィンドウ
 ---
 
-*画像*
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/fleet.png)
 
 上部には艦隊の情報を表示します。左から
 
@@ -30,7 +30,7 @@
 ### 全艦隊ウィンドウ
 ---
 
-*画像*
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/fleetoverview.png)
 
 全艦隊の状態を表示します。  
 連合艦隊を結成している場合は、下部にどの連合艦隊を結成しているかが表示されます。  

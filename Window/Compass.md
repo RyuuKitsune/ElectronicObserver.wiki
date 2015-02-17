@@ -1,7 +1,7 @@
 ## 羅針盤ウィンドウ
 ---
 
-*画像*
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/compass.png)
 
 出撃時は
 
