@@ -1,12 +1,12 @@
 ## 通知機能
 ---
 
-*画像*
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/notification.png)
 
 ### 概要
 ---
 
-遠征の帰投や艦船の建造といった情報を通知する機能です。  
+遠征の帰投や艦船の建造といったイベントを通知する機能です。  
 本ツールには以下の通知が実装されています。
 
 * 入渠完了
@@ -17,6 +17,9 @@
 
 ### 設定
 ---
+
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/confignotification.png)
+
 それぞれの通知について、個別に以下の項目を設定できます。
 
 * 通知音(お好みの音声を設定できます)
@@ -54,7 +57,7 @@
 ### 備考
 ---
 
-* 通知の画像は、BMP/JPG/GIF/PNG/TIFF 形式のファイルなら読み込めるはずです。  
+* 通知の画像は、BMP/JPEG/GIF/PNG/TIFF 形式のファイルなら読み込めるはずです。  
 なお、透過画像には対応していません。
 * 通知の音声は wav 形式のファイルに限ります。
 * サイズを設定したい場合、指定したいサイズの無地のpng画像等を用意すると実現できます。
