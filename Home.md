@@ -6,10 +6,11 @@
 ### 性能諸元
 ---
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/mainimage.png)
+![](https://github.com/andanteyk/ElectronicObserver/wiki/media/mainimage2.png)
 
 各機能はそれぞれウィンドウとして独立しており、自由にドッキング・タブ化するなどしてレイアウト可能です。
 
+* 内蔵ブラウザ(スクリーンショット, ズームなど)
 * [艦隊](Fleet)(状態(遠征中, 未補給など), 制空戦力, 索敵能力)
     * 個艦(Lv, HP, コンディション, 補給, 装備スロット)
     * 艦隊一覧(全艦隊の状態を一目で確認できます)
@@ -33,7 +34,7 @@
 
 *このリンクの更新は遅れる可能性があります。最新版は[こちら](http://electronicobserver.blog.fc2.com/)で確認してください。*  
 
-[ver. 0.3.1 (2015/02/26)](http://bit.ly/1EtmIFt)  
+[ver. 1.0.0 (2015/03/04)](http://bit.ly/1NfQ1iB)  
 
 更新内容・履歴は[こちら](ChangeLog)で確認できます。  
 
