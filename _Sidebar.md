@@ -1,6 +1,7 @@
 * [トップページ](Home)
 * ウィンドウ
     * [メイン](Main)
+    * [ブラウザ](Browser)
     * [艦隊](Fleet)
     * [グループ](ShipGroup)
     * [入渠](Dock)
