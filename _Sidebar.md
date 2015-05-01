@@ -12,6 +12,7 @@
     * [戦闘](Battle)
     * [図鑑](Album)
     * [情報](Information)
+    * [ウィンドウキャプチャ](WindowCapture)
 * 機能
     * [設定](Config)
     * [レコード](Record)
