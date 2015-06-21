@@ -1,3 +1,5 @@
+Later, this page will be edited to provide an English help for the program, closer to more major releases [0.2a, 1.0b]. For now, the Japanese original will take this position.
+
 ## 七四式電子観測儀
 ---
 
