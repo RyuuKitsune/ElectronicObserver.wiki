@@ -1,11 +1,11 @@
-## 工廠ウィンドウ
+## Arsenal Window
 ---
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/arsenal.png)
 
-建造中の艦名と残り時間を確認できます。  
-右クリックすると設定が開きます。  
+Shows ships currently under construction, and the remaining time.  
+Right clicking will display the context menu.  
 
-* ***艦名を表示***  
-建造中の艦名を表示するかを指定します。  
-Offの場合、`???`として表示されます。  
+* ***Show Ship Name***  
+Toggle the display of under-construction ship names.  
+When set to Off, only `???` will be displayed.  
