@@ -1,60 +1,54 @@
-## 艦隊ウィンドウ
+## Fleet Window
 ---
 
-### 個別艦隊ウィンドウ
+### Individual Windows
 ---
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/fleet.png)
+![](http://puu.sh/iQ5kZ/4f38978e72.png)
 
-上部には艦隊の情報を表示します。左から
+The upper box displays information about the fleet itself. From left to right (tooltips in parentheses):
 
-* 艦隊名(合計レベル/平均レベル/ドラム缶搭載/大発動艇搭載/総搭載資源量/一戦当たりの消費資源量(目安))
-* 状態(状態による。未補給の資源や残り遠征回数など)
-* 制空戦力(確保/優勢/均衡/劣勢となる敵制空値)
-* 索敵能力(各計算式における索敵能力)
+* Fleet Name (Total Level/Average Level/Drums Equipped/Landing Craft Equipped/Resource Consumption/Estimated Resource Consumption per Node)
+* Status (As applicable: repair time, morale restoration time, expedition time, supply costs, etc.)
+* Air Power (Enemy values at which Air Supremacy/Superiority/Parity/Denial is achieved)
+* LoS (LoS value for each formula)
 
-です。(括弧内はマウスオーバーするとツールチップとして表示されます)  
-この部分を右クリックするとメニューが開き、「クリップボードにコピー」すると現在の編成をクリップボードにコピーできます。  
-上画像の編成の場合、以下のようにコピーされます。  
+By right clicking on this box, you can copy your current fleet composition to the clipboard. Below is an example, based on the fleet shown above.
 
 ```
-主力水雷戦隊	制空戦力95/索敵能力24.8
-伊401改/150	61cm五連装(酸素)魚雷+4x2
-呂500/144	潜水艦53cm艦首魚雷(8門)x2
-大和改/143	試製51cm連装砲/46cm三連装砲+2/零式水上観測機/一式徹甲弾+1
-Bismarck drei/130	
-加賀改/150	流星改x3/熟練艦載機整備員
-あきつ丸改/62	烈風改/烈風(六〇一空)x2
+主力艦隊	Air Power 98/Total LoS 36
+Mutsu Kai/118	46cm Twin Gun Mount Prototype/41cm Twin Cannon/Type 0 Observation Seaplane/Type 91 AP Shell+3
+Italia/41	41cm Twin Cannonx2/Type 0 Recon Seaplane/Type 91 AP Shell
+Kitakami Kai Ni/98	Type A Ko-hyoteki/OTO 152mm Triple Rapid Fire Gun Mount x2
+Ooi Kai Ni/98	Type A Ko-hyoteki/OTO 152mm Triple Rapid Fire Gun Mount x2
+Akagi Kai/88	Reppuu (601 Air Group)/Suisei (601 Air Group)/Suisei (Comet) (Egusa Squadron)/Saiun
+Kaga Kai/88	Ryuusei (601 Air Group)x2/Tenzan Model 12 (Tomonaga Squadron)/Reppuu (601 Air Group)
 ```
-
-(なお、現在のスロットどおりにコピーされるため、同じ装備が並んでいても改修値が違う場合・同じ装備の間に別の装備が挟まっている場合は"x2"のようにまとまらず個別に表示されます。)
 
 ***
 
-下部には個艦の情報を表示します。左から
+The lower area shows individual ship information. From right to left (tooltips in parentheses):
 
-* 艦名(パラメータ(基本値/装備込み)。右クリックで[図鑑](Album)を開きます)
-* 現在のレベル/次のレベルに必要な経験値(改装/Lv99/Lv150までの必要経験値)
-* HP(パーセンテージ/中破・大破までのダメージ)
-* コンディション(キラ遠征可能回数/疲労回復目安)
-* 搭載燃料/弾薬ゲージ(搭載資源の具体値)
-* 装備アイコン・搭載機数(具体的な装備と改修値/搭載機数/昼戦・夜戦・対空攻撃種別)
-
-です。マウスオーバーすると詳細データ(括弧内)が確認できます。  
-なお、搭載機数表示は減少していると赤色、全損していると紫色、艦載機以外を搭載している場合は灰色になります。
+* Ship name (Stats [Base/With Equipment], right-clicking opens the [Encyclopedia](Album))
+* Current level, XP to next level (XP to next goal: Remodel/Lv99/Lv150)
+* HP (Percentage/Damage to Moderate or Critical)
+* Condition (Great Success expedition attempts remaining/Morale restoration time)
+* Current Fuel/Ammo Gauge (numeric values)
+* Equipment icon/plane slots (equipment names, plane slot information, and night/day/AACI attack type)
+  
+Slots where planes have been lost have the number highlighted in red, when all are lost in purple, and when planes are not equipped in grey.  
 
 ***
 
-[設定](Config)から各種レイアウトを変更することができます。  
-最もコンパクトな設定にすると以下のようになります。  
+Specific choices can be made in the [Settings](Config).  
+A fully compacted example can be seen below.  
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/fleet_short.png)
 
-### 全艦隊ウィンドウ
+### Fleet List
 ---
 
-![](https://github.com/andanteyk/ElectronicObserver/wiki/media/fleetoverview.png)
+![](http://puu.sh/iQ5DC/12ee6e8164.png)
 
-全艦隊の状態を表示します。  
-連合艦隊を結成している場合は、下部にどの連合艦隊を結成しているかが表示されます。  
-
+Shows the status of all fleets at a glance.  
+When Combined Fleet is active, the type of combined fleet will be displayed at the bottom.  
