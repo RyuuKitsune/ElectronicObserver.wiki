@@ -28,6 +28,8 @@ This tool is not intended to browse pages other than those belonging to the Kanc
 * ***Apply Style Sheet***  
 The stylesheet is intended to remove unneeded whitespace and header from the Kancolle game page. Some circumstances may prevent its proper usage.  
 In such a case, please uncheck the item on the menu and refresh the page, where it will be displayed as if a normal browser.  
+* ***Set Region Cookie***  
+The region cookie fools DMM.com into believing you are accessing the service from within Japan, and can be used to bypass the region locking on Kancolle. If you are getting "this service is not available in your area" messages, please clear your cache, set the region cookie, set your language to Japanese, and try again.
 * ***Alignment***  
 Sets the alignment of the toolbar.  
 If set to invisible, the toolbar can be made to reappear by right clicking the window (if Kancolle is not loaded), or clicking the whitespace outside of the game (if Kancolle is loaded).
