@@ -1,64 +1,64 @@
-Later, this page will be edited to provide an English help for the program, closer to more major releases [0.2a, 1.0b]. For now, the Japanese original will take this position.
 
-## 七四式電子観測儀
+## Type 74 Electronic Observation Device
 ---
 
-現在鋭意開発中の艦これ補助ブラウザです。  
+A Kancolle-use browser under constant development.
 
-### 性能諸元
+### Included Functions
 ---
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/mainimage2.png)
 
-各機能はそれぞれウィンドウとして独立しており、自由にドッキング・タブ化するなどしてレイアウト可能です。
+Each function is located in separate windows, and can be freely docked, moved, and arranged by the user.  
+Below is a brief explanation. **For more details, please see the [Wiki.](https://github.com/RyuuKitsune/ElectronicObserver/wiki)**  
 
-* [内蔵ブラウザ](Browser)(スクリーンショット, ズーム, ミュートなど)
-    * プロキシを介して(他ブラウザの情報をもとに)動作することもできます
-* [艦隊](Fleet)(状態(遠征中, 未補給など), 制空戦力, 索敵能力)
-    * 個艦(Lv, HP, コンディション, 補給, 装備スロット)
-    * 艦隊一覧(全艦隊の状態を一目で確認できます)
-    * [グループ](ShipGroup)(任意の艦娘の状態をグループ化して表示できます)
-* [入渠](Dock)(入渠艦, 残り時間)
-* [工廠](Arsenal)(建造中の艦名, 残り時間)
-* [司令部](Headquarters)(提督情報, 資源情報)
-* [羅針盤](Compass)(次の進路, 敵編成・獲得資源等のイベント予測)
-* [戦闘](Battle)(戦闘予測・結果表示)
-* [情報](Information)(中破絵未回収艦一覧, 海域ゲージ残量など)
-* [任務](Quest)(達成回数/最大値表示)
-* [図鑑](Album)(艦船/装備図鑑)
-* 装備一覧
-* [通知](Notification)(遠征・入渠完了, 大破進撃警告など)
-* [レコード](Record)(開発・建造・ドロップ艦の記録など)
-* [ウィンドウキャプチャ](WindowCapture)(他プログラムのウィンドウを取り込む)
+* Internal browser (including screenshot, mute, and zoom)
+* Fleet display (status [on expedition, needs supplies, etc.], air power, LoS)
+    * Individual ship display (Level, HP, condition, supplies, equipment slots)
+    * Fleet list (see all fleet statuses at a glance)
+    * Grouping (group your ships and track them differently)
+* Dock (current ships, remaining time)
+* Arsenal (current construction, remaining time)
+* Headquarters (Admiral status, resource display)
+* Compass (upcoming route, enemy fleet display, resource gain/losses)
+* Battle (battle prediction and results)
+* Information (unseen CGs, crafting results, map gauges)
+* Quests (with complete tracking)
+* Encyclopedia (of ships and equipment)
+* Equipment List
+* Notifications (expeditions, docing, critical damage, and more)
+* Records (keep records of drops, constructions, and developments)
+* Window Capture (capture external windows into the program)
 
-なお、全ての機能において艦これ本体の送受信する情報に干渉する操作は行っていません。
+None of these functions interfere with Kancolle's normal, legal operation.
 
-### ダウンロード
+### Download
 ---
 
-*このリンクの更新は遅れる可能性があります。最新版は[こちら](http://electronicobserver.blog.fc2.com/)で確認してください。*  
+Please see the latest download information at the releases page on GitHub.
+That can be found [here](https://github.com/RyuuKitsune/ElectronicObserver/Releases).
 
-[ver. 1.4.0 (2015/06/17)](http://bit.ly/1GOwsMb)  
-
-更新内容・履歴は[こちら](ChangeLog)で確認できます。  
-
-### インストール・初期設定
+### For Developers
 ---
 
-[インストール方法はこちらを参照](Install)してください。**ご使用の前に必ずご一読ください。**  
-[設定はこちらを参照](Config)してください。  
+The Kancolle API is documented (in Japanese only) at the original project's [Other/Information/](https://github.com/andanteyk/ElectronicObserver/tree/develop/ElectronicObserver/Other/Information).
+ Use as you wish, but no guarantee of accuracy is made.
 
-### 免責事項・注意
+Please be careful of the exceution directory.
+The Assets.zip file must exist in the running directory of the program.
+
+This project is licensed under the MIT License, for more information, see [here.](https://github.com/RyuuKitsune/ElectronicObserver/blob/master/LICENSE)  
+
+### Libraries Used
 ---
 
-**本ツールを利用したことによって受けた利益・損害その他あらゆる事象について、開発者 Andante は一切の責任を負いません。**  
-**自己責任の上でご利用ください。**  
-また、課金等のデリケートな処理に関しては、念のため通常の手段での接続(本ツールを介さない接続)をお勧めします。
+* [DynamicJson](http://dynamicjson.codeplex.com/)
+* [DockPanel Suite](http://dockpanelsuite.com/)
+* [FiddlerCore](http://www.telerik.com/fiddler/fiddlercore)
 
-なお、このWikiの内容は最新版とは異なる可能性があります。
-
-### 連絡先など
+### Contact/Other
 ---
 
-* 配布サイト: [ブルネイ工廠電気実験部](http://electronicobserver.blog.fc2.com/)
-* 開発: [Andante](https://twitter.com/andanteyk)
+* Original Japanese Distribution Website:[ブルネイ工廠電気実験部](http://electronicobserver.blog.fc2.com/) (bug reports affecting the program itself should be made here)
+* English Distribution Home: [Ryuu Kitsune's Tumblr](http://tumblr.rkitsune.com/elecobs)
+* Original Developer:[Andante](https://twitter.com/andanteyk)
