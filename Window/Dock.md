@@ -1,7 +1,7 @@
-## 入渠ウィンドウ
+## Dock Window
 ---
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/dock.png)
 
-入渠艦と残り時間を確認できます。  
-マウスポインタを合わせると、完了時間が確認できます。  
+Shows docked ships and their current remaining repair time.  
+Mousing over will display the end time in a tooltip.  
