@@ -1,55 +1,53 @@
-## グループ
+## Group
 ---
 
-所属艦娘の状態をグループ化して確認することができます。
+Shows the status of all of your owned ships, and allows you to track them by separating them into groups.
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/shipgroup.png)
 
-上部タブをクリックすると下部のグリッドにデータが表示されます。
-このタブはドラッグ&ドロップで並び替えすることができます。
-また、右クリックでメニューを表示できます。
+Clicking one of the tabs at the top will display its data.
+Tabs can be rearranged by clicking and dragging.
+A context menu can be opened by right-clicking.
 
-* ***グループの追加***  
-新規グループを追加します。
-* ***グループ名の変更***  
-グループ名を変更します。
-* ***グループの削除***  
-グループを削除します。元に戻すことは出来ないので注意してください。
-* ***自動更新する***  
-グループの内容をゲームに合わせて自動で更新するかを指定します。  
-* ***ステータスバーを表示する***  
-下部のステータスバー(合計Lv等)を表示するかを指定します。  
-狭い環境では非表示にすることで艦船表示エリアを広げることができます。  
+* ***Add Group***  
+Creates and adds a new group.  
+* ***Change Group Name***  
+Changes the name of the group.  
+* ***Delete Group***  
+Deletes the group. This action cannot be undone.  
+* ***Automatically Update***  
+Automatically update the contents of the group with the game.  
+* ***Show Status Bar***  
+Shows the status bar (total level, etc.) at the bottom of the window.  
+Disabling the status bar may increase available screen space on small monitors.  
 
-下部グリッドで艦娘を選択し右クリックするとメニューが表示され、操作を行うことができます。
+Right clicking individual ships (or a selection of multiple ships) in the grid view will provide a context menu.
 
-* ***グループへ追加***  
-現在選択されている艦娘を他のグループへ追加(コピー)します。  
-* ***新規グループの作成***  
-現在選択されている艦娘で新しいグループを作成します。
-* ***現在の艦隊を追加***  
-指定した艦隊のメンバーを現在のグループへ追加します。
-* ***列フィルタ***  
-列ごとに 表示/非表示 を設定することができます。
-* ***列の自動調整***  
-列幅を自動で調整します。
-* ***艦名をスクロールしない***  
-横にスクロールしても艦名までの列は常に画面内に残るようにします。
-* ***CSV出力***  
-現在のグループに所属している艦娘のデータをCSVファイルに出力します。  
-* ***削除***  
-現在選択されている艦娘をグループから削除します。
+* ***Add to Group***  
+Adds (copies) the currently selected ship girls to a group.  
+* ***Create a New Group***  
+Creates a new group with the selected ship girls.
+* ***Add Current Fleet to Group***  
+Adds the members of one of your current fleets to the current group.
+* ***Filter By***  
+Changes the display settings of the columns. 
+* ***Automatically Adjust Columns***  
+Adjusts column width to fit content.
+* ***Do not scroll ship names***  
+Keeps ship names (and related information) snapped to the side during horizontal scrolling.
+* ***Output CSV***  
+Outputs the current group's ship data to a CSV spreadsheet file.
+* ***Delete***  
+Removes the selected ship girl from the group.
 
-なお、「*全所属艦*」グループについては変更(追加・削除等)を行うことができません。  
-ソートのみが許可されます。
+The "*全所属艦*" (all ships) group cannot be edited, only sorted.  
 
-### 備考
+### Notes
 ---
 
-処理速度の関係上、グループデータの自動更新は
+Depending on your processing speed, the group data automatic update function activates
 
-* 母港を開いたとき
-* 進撃した時
-
-にのみ行われます。  
-同じタブを再選択すると手動で更新できます。
+* When you return to port
+* During sorties
+  
+Re-selecting a tab will also refresh its contents.
