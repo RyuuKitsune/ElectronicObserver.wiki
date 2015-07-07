@@ -1,41 +1,41 @@
-## ブラウザウィンドウ
+## Browser Window
 ---
 
-艦これクライアント本体を表示します。
+Displays the main Kancolle game client.
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/browser.png)
 
-ツールバーのアイコンから各種操作ができます。  
-主にその他アイコン(ツールバーの最後のアイコン)をクリックしたときのメニューについて説明します(基本的にアイコンと同様の動作をします)。  
+Each feature can be activated using the toolbar icon.  
+The menu has many of the same functions (with names) and is the last icon on the toolbar.  
 
-* ***スクリーンショット***  
-艦これ画面をキャプチャし、画像として保存します。  
-[設定](Config)で指定したフォルダに、現在時刻をもとにしたファイル名で保存されます。  
-なお、ズーム倍率に依存せず、常に等倍のものが保存されます。  
-* ***ズーム***  
-ブラウザ部の拡大率を指定します。  
-最小10%、最大1000%です。  
-* ***ミュート***  
-艦これ本体の音をミュート/解除します。
-* ***更新***  
-ページを再読み込みします。猫った場合・不調な場合にお使いください。  
-サーバーに多少負荷がかかるので、過度な使用はお控えください。  
-* ***ログインページへ移動***  
-[設定](Config)で指定されたログインページへ移動します。
-* ***移動***  
-任意のページへ移動します。ダイアログが開くのでURLを入力して`OK`してください。  
-基本的に艦これのページ以外を閲覧することは想定していません。表示が崩れる可能性がありますがご容赦ください。
-* ***スタイルシートを適用する***  
-基本的には周辺部の余白を削除しブラウザ部のみ表示するようになっていますが、環境によってはうまく働かず表示が崩れることがあります。  
-そういった場合にはチェックを外して読み込んでください。通常のブラウザと同様に表示されますので、手動で調整してください。  
-* ***配置***  
-ツールバーの配置を選択します。  
-非表示状態から再表示するには、艦これを読み込んでいない場合はブラウザ部の右クリックメニューから、読み込んでいる場合は適当な余白部分をクリックから再表示できます。
+* ***Screenshot***  
+Captures the Kancolle game screen and saves it to a file.  
+The screenshots will be saved to the folder specified in the [settings](Config).  
+The size of screenshots should be independent of your zoom level and native game resolution.  
+* ***Zoom***  
+Sets magnification of the game area.  
+Minimum is 10%, maximum is 1000%。  
+* ***Mute***  
+Mutes all sound from the main Kancolle game.
+* ***Refresh***  
+Refreshes the game page. Use in case of error cat or other unusual situation.  
+Repeated use may cause a burden on the servers and is not suggested.  
+* ***Go To Login Page***  
+Navigates the browser to the log-in page specified in the [settings](Config).
+* ***Go to...***  
+Navigates the browser to a specific page. Enter the URL in the dialog box and hit OK.  
+This tool is not intended to browse pages other than those belonging to the Kancolle game. Beware of any side-effects.
+* ***Apply Style Sheet***  
+The stylesheet is intended to remove unneeded whitespace and header from the Kancolle game page. Some circumstances may prevent its proper usage.  
+In such a case, please uncheck the item on the menu and refresh the page, where it will be displayed as if a normal browser.  
+* ***Alignment***  
+Sets the alignment of the toolbar.  
+If set to invisible, the toolbar can be made to reappear by right clicking the window (if Kancolle is not loaded), or clicking the whitespace outside of the game (if Kancolle is loaded).
 
-### 備考
+### Notes
 
-* このブラウザは Internet Explorer 7 相当のものとして動作します。そのため、一部ページでは表示が乱れる可能性があります(2015/03/05現在、艦これのプレイに支障はありません)。  
-レジストリを書き換えることでバージョンを変更することができますが、本題に支障がないので現在は扱いません。
-* 一部環境では表示が崩れる可能性があります。その場合は上記対策を試すか別のブラウザを利用の上[プロキシモードで接続](Install)してください。  
-* ブラウザ部は別のプロセスとして働きます。  
-艦これ本体の音量調整等は`ElectronicObserver.exe`ではなく`EOBrowser.exe`から行ってください。  
+* This browser uses the Internet Explorer internal engine. This may cause some pages to display improperly, but has no effect on Kancolle's normal operation.  
+The registry can be used to change the browser version, but this is currently not necessary.  
+* Some situations may cause bugs or unintended effects on the game. To confirm these, please try using another browser or [connecting through a proxy](Install).  
+* The browser window runs as its own process.  
+To control Kancolle game volume, set it for the `EOBrowser.exe` process, not the `ElectronicObserver.exe` process (which is the volume of notifications).  
