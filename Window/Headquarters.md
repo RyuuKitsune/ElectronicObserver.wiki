@@ -1,12 +1,12 @@
-## 司令部ウィンドウ
+## Headquarters Window
 ---
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/headquarters.png)
 
-現在の資源や司令部状況を確認できます。
+Displays your resources and your current admiral status.  
 
-* 提督名・階級・コメント
-* 艦隊司令部Lv./次のレベルまで(Lv上限の場合は累積経験値)
-    * マウスオーバーで経験値・戦果の差分を確認できます(前回のランキング更新/前日/今月)
-* 保有艦船数・装備数(イベント参加不能域になると赤に、満杯になると点滅します)
-* 各種保有資源数(自然回復上限を超えると黄色になります)
+* Admiral name, rank, comment
+* Admiral level, XP to next level (at maximum level, displays total XP)
+    * Tooltip displays current XP and rank points (Per session, last day, last month)
+* Current ship and equipment total/slots (displayed in red when event participation is impossible, blinks at maximum)
+* Resource values (value's background turns orange when past natural regeneration cap)
