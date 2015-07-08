@@ -1,27 +1,27 @@
-##戦闘ウィンドウ
+## Battle Window
 ---
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/battle.png)
 
-上から
+From top to bottom, displays:
 
-* 陣形/交戦形態
-* 索敵(電探マークは「索敵機使用せず」、△は「未帰還機あり」)
-* 制空状態(中央)
-* 航空戦Stage1(空対空戦闘)撃墜数(水上機マークは「触接成功」)
-* 対空砲火(中央)(高角砲マークは「対空カットイン発動」。数字は発動艦の番号)
-* 航空戦Stage2(艦対空戦闘)撃墜数(爆撃機&攻撃機のみ)
-* 各艦船の戦闘後HP・被ダメージ
-* 損害率・勝利判定予測
+* Formation/engagement type
+* Scouting (Radar icon signifies scouting without planes, △ signifies some planes did not return)
+* Air Superiority status (center)
+* Air Combat stage 1 results (fighter planes shot down) (Seaplane icon represents successful Contact)
+* Anti-aircraft fire (center) (High-angle gun icon represents AA Cut-in, number is the position of the activated ship)
+* Air Combat stage 2 (attack planes shot down)
+* Each ship's end-battle HP and damage (taken and recieved)
+* MVP display (highlighted in gold)
+* Damage percentage/battle rank prediction.
 
-です。各項目にマウスオーバーすると詳細情報が確認できます。  
-また、夜戦時は一部項目が切り替わります(照明弾投射、夜間触接など)。  
-連合艦隊(機動部隊/水上部隊)にも対応しています。  
+Hovering over each portion will display more detailed information.  
+During night battle, some portions may change (representing searchlights, star shells, and Night Contact).  
+This function also supports combined fleets.  
 
-#### 備考
+#### Notes
 
-* 航空戦マスでは、各項目にマウスオーバーで第1次・第2次航空戦の詳細を確認できます。
-* 航空隊を全滅させると数字が赤くなります。  
-航空戦マスでは「-46/71」といった場合でも赤くなることがありますが、これは表示上の問題であり全機撃墜には成功しています。  
-ツールチップを合わせれば確認できます。
-* "#1"といった表示は発動艦の番号を示します。旗艦が#1、二番艦が#2、以下同様です。
+* On air battle nodes, mouseover tooltips will display results for both rounds of air battle.
+* If all planes of a type are destroyed, that portion will be displayed in red.  
+If the number is displayed in red, but not all planes are lost (example: -46/71), there may be an error displaying. Please confirm by using the tooltip.
+* "#1" signifies the flagship, "#2" signifies the second ship in the fleet, etc.
