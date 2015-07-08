@@ -1,15 +1,15 @@
-## 情報ウィンドウ
+## Information Window
 ---
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/information.png)
 
-状況に応じて各種情報が表示されます。
+Displays contextual information in various situations.
 
-|状況|表示内容|
+|Situation|Display|
 |:--|:--|
-|出撃中|海域ゲージ残量表示|
-|演習前|敵艦隊名・獲得経験値予測|
-|開発失敗|開発できたはずの装備(?)|
-|図鑑|未入手艦&装備・中破絵未回収艦表示|
-|遠征帰投|入手経験値など|
-|ランキング|各提督の司令部Lv・経験値表示|
+|Sortie|Map gauge (HP/clears remaining)|
+|Practice|Enemy fleet name, XP prediction|
+|Development Failure|Equipment if development had succeeded|
+|Encyclopedia|Unobtained ships and equipment, ships without damaged CGs|
+|Expedition Return|XP gained, etc.|
+|Ranking|Displays each Admiral's level and XP|
