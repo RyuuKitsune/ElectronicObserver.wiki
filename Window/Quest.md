@@ -1,31 +1,31 @@
-## 任務ウィンドウ
+## Quest Window
 ---
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/quest.png)
 
-各種任務を確認できます。  
-なお、艦これの仕様上、任務は各ページを開くまで更新されません。  
+View the status and information about quests.  
+The list of active quests does not refresh itself, and must be refreshed by re-opening each quest page in-game.  
 
-任務カウンタが実装されており、現在の達成回数/達成に必要な回数を表示することができます。  
-この記録は本ツールを閉じても保持されます。  
-カウンタは任務未ロード時でも動作しますが、ウィンドウには表示されないためなるべく早く任務画面を開くことをお勧めします。  
+A counter is built in, and can display the complete/needed number of actions.  
+These counters are preserved between startups.  
+The counters activate when the quest page is opened (as above), so for most accurate counting, opening the quest pages is recommended early.  
 
-リストを右クリックするとメニューが開きます。  
+Right clicking the list provides a context menu.  
 
-* ***遂行中のみ表示***  
-遂行中の任務のみ表示します。  
-* ***一回限りの任務を表示***
-* ***デイリー任務を表示***
-* ***ウィークリー任務を表示***
-* ***マンスリー任務を表示***  
-それぞれ、各任務を表示します。チェックを外した場合非表示になります。
-* ***初期化***  
-全ての任務とその進捗データを消去します。  
-実際の任務データとカウンタがずれてしまった場合に使用してください。
+* ***Show In Progress Only***  
+Only displays quests currently activated.  
+* ***Show One-Time Quests***
+* ***Show Dailies***
+* ***Show Weeklies***
+* ***Show Monthlies***  
+Shows each type of quest. Unchecking will cause that type to disappear.
+* ***Initialize***  
+Reset all quest completion data.  
+Use when the in-game quests and counters have significant discrepancy.
 
-### 備考
+### Notes
 ---
 
-* 任務カウンタは「1回限りの任務」及び「特殊編成のあるマンスリー任務」では未実装です。  
-デイリー・ウィークリー・一般のマンスリー任務でのみ有効です。
-* 「敵輸送船団を叩け！」及び「敵補給艦を3隻撃沈せよ！」の進捗が重複している艦これ本体の仕様については対応しません。
+* Counters are currently not implemented for one-time and special composition monthly quests.  
+They are currently only implemented for daily, weekly, and normal monthly quests.
+* Transport ship quests may show as duplicates. This has no effect on the Kancolle game.
