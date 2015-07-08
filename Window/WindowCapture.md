@@ -1,24 +1,23 @@
-## ウィンドウキャプチャ
+## Window Capture
 ---
 
-他のプログラムのウィンドウを取り込み、ドッキングさせることができます。
+Capture windows from external applications, and dock them within the Electronic Observer.
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/WindowCapture.png)
 
-### 使い方
+### Usage Method
 
-1. メインメニューから `表示` - `ウィンドウキャプチャ` - `コントロールウィンドウ` を開きます。
-1. ウィンドウ内のアイコンをお好みのウィンドウにドラッグ＆ドロップします。
-1. 成功すれば取り込まれています。自由にドッキングしてレイアウトしてください。
+1. Open the window capture function in the "View" menu.
+1. Drag the icon shown to the window you wish to capture.
+1. Upon success, the window can be captured and docked within your layout.
 
-### 使用例
+### Example
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/WindowCapture_Usage.png)
 
-攻略メモを埋め込んだり別の艦これ用ツールと一緒に動かしたり、はたまた暇つぶしに別のゲームを入れてみたり…  
-使い道は無限大です。  
+The possibilities are endless: capture a Notepad to take notes on the game, calculator for estimations, even play another game alongside Kancolle...
 
-### 備考
+### Notes
 
-* ウィンドウによっては取り込めない・誤動作を引き起こす可能性があります。  
-個別には対応できませんのでご了承ください。
+* Capturing some windows may cause them to be unstable.  
+As the issue is dependent on individual programs, support cannot be provided.
