@@ -1,30 +1,29 @@
-## 図鑑
+## Encyclopedia
 ---
 
-各種パラメータの確認をすることができます。
+Allows you to view in-depth data for ships and equipment.
 
-### 艦船図鑑
+### Ship Encyclopedia
 ---
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/albumship.png)
 
 
-* 左側の艦船一覧をクリックすると該当艦が開けます。
-* 対潜・回避・索敵・初期装備は、実際に入手・遭遇するまで不明です。これらのパラメータは計算で推測して求めているため、アバウトな値になることがあります。
-* パラメータの数値ボックスはレベルを表しており、該当レベル時の対潜・回避・索敵を表示します。
-* 装備を右クリックすると、該当する装備の図鑑を開くことができます。
-* 改装前/改装後の艦名部をクリックすると該当艦のページに移動します。
-* メニューから全艦のパラメータをCSVファイルに出力することができます。  
-データ用と閲覧用の二種類があり内容が異なります、用途に合わせてお使いください。
+* Clicking a ship in the left-hand pane will display its information.
+* The values for ASW, Evasion, LoS, and base equipment cannot be accurate unless the ship's initial configuration has been encountered. Without this information, it will be approximated.
+* The parameters in the third column are determined at the level entered in the top box.
+* Right clicking on an item of equipment will open its equipment encyclopedia page.
+* Clicking on the Before/After remodel ship names will display the corresponding page.
+* From the menu, you can output the encyclopedia data to a CSV spreadsheet.  
+Both data and display use can be outputted, use as fits your intent.
 
-### 装備図鑑
+### Equipment Encyclopedia
 ---
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/albumequipment.png)
 
-* 左側の装備一覧をクリックすると該当装備が開けます。
-* [通信データを保存する](Config)設定が有効なとき、装備画像を表示できます。  
-ただし、既に入手しているもの(具体的には該当フォルダにファイルが保存されているもの)に限ります。  
-保有装備に限りますが、艦これ本体の装備図鑑ページをすべて開くと埋めることができます。  
-* 初期装備艦の艦名を右クリックすると、該当する艦船の図鑑を開くことができます。  
-* 艦船図鑑と同様、メニューから全装備のパラメータをCSVファイルに出力することができます。
+* Clicking a piece of equipment in the left-hand pane will display its information.
+* Equipment images can be displayed by enabling the [Save all received data](Config) option.  
+However, images can only be displayed of equipment you own, and/or have owned before (by going to the in-game encyclopedia page).
+* Right-clicking a ship in the "initially equipped" box will open its page in the ship encyclopedia.  
+* As with the ship encyclopedia, you can export the data to a CSV spreadsheet.
