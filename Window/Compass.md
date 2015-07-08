@@ -1,23 +1,22 @@
-## 羅針盤ウィンドウ
+## Compass Window
 ---
 
 ![](https://github.com/andanteyk/ElectronicObserver/wiki/media/compass.png)
 
-出撃時は
+During sorties, displays:
 
-* 出撃海域
-* 次のセル
-* 次のイベント(戦闘、資源獲得など)
-* 詳細情報(敵編成、獲得資源量など)
+* Sortie map
+* Next node
+* Next event (battle, resource gain, etc.)
+* Detailed information (enemy fleet composition, resource amount, etc.)
 
-演習時は
+During practice (PvP), displays:
 
-* 敵提督名・階級・コメント
-* 司令部Lv/経験値
+* Enemy Admiral name, rank, comment
+* HQ Level, total XP
 
-を表示します。
 
-また、戦闘時は敵艦隊の編成を表示します。  
-既に遭遇したことのある艦隊の場合は、戦闘前に表示することが可能です。  
-艦名を右クリックすると該当する[図鑑](Album)を開くことができます。
-また、艦名や装備欄にマウスオーバーすると詳細データを確認できます。
+This window can show the composition of enemy fleets.  
+If you have seen a particular composition before, it can be displayed before battle.  
+Right clicking a ship will bring up its page in the [Encyclopedia](Album).  
+Additionally, hovering over a ship will bring a detailed tooltip, including equipment.
